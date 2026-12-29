@@ -1,4 +1,4 @@
-# TP3 : communication asynchrone avec JMS et ActiveMQ
+# TP2 JMS : communication asynchrone avec JMS et ActiveMQ
 
 Une API Spring Boot dépose des messages dans un broker ActiveMQ et répond immédiatement.
 Le traitement est fait ensuite par des consommateurs JMS.

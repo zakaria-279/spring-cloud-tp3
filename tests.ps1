@@ -1,4 +1,4 @@
-# Tests fonctionnels du TP3 : ActiveMQ et l'application doivent tourner.
+# Tests fonctionnels du TP JMS : ActiveMQ et l'application doivent tourner.
 $ErrorActionPreference = "Stop"
 $api = "http://localhost:8081/api"
 
